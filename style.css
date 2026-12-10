@@ -108,35 +108,90 @@ h1 {
 .release { margin-top: 13px; color: var(--muted); font-size: 14px; line-height: 1.6; font-variant-numeric: tabular-nums; }
 .release span { margin-inline: 4px; }
 
-.saturn {
+.product-preview {
   position: sticky;
   grid-area: 1 / 1 / 3;
   align-self: start;
-  top: clamp(28px, 18svh, 170px);
-  min-width: 0;
-  margin-top: clamp(22px, 4vw, 64px);
+  justify-self: center;
+  top: clamp(20px, 10svh, 88px);
+  width: min(100%, 424px);
+  margin-top: clamp(16px, 3.3vw, 52px);
 }
-.saturn-frame {
-  overflow: hidden;
-  aspect-ratio: 1.82;
+.popup-preview {
+  display: grid;
+  gap: 8px;
+  padding: 15px;
+  border: 1px solid #293349;
+  border-radius: 9px;
+  background: #15171e;
+  color: var(--paper);
+  font-size: 13px;
+  line-height: 1.4;
+  --popup-field: #15171e;
+  --popup-panel: #20242f;
+  --popup-border: #3b4456;
 }
-.saturn img {
+.popup-preview-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 19px;
+}
+.popup-preview-active {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  color: #b8d5ff;
+  font-size: 13px;
+  font-weight: 650;
+}
+.popup-preview-power {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #869dff;
+  border-radius: 10px;
+  background: #1b2540;
+  font-size: 22px;
+}
+.popup-preview-modes, .popup-preview-controls, .popup-preview-providers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.popup-preview-modes > div, .popup-preview-autofill, .popup-preview-controls span,
+.popup-preview-settings, .popup-preview-value, .popup-preview-key-link, .popup-preview-actions > * {
+  padding: 8px 9px;
+  border: 1px solid var(--popup-border);
+  border-radius: 6px;
+}
+.popup-preview-modes > div, .popup-preview-settings { background: var(--popup-panel); }
+.popup-preview-modes kbd { display: table; margin-top: 4px; background: var(--popup-field); }
+.popup-preview-autofill { text-align: center; }
+.popup-preview-controls { margin-top: 5px; }
+.popup-preview-controls span:last-child { background: var(--popup-panel); }
+.popup-preview-settings { display: grid; gap: 8px; }
+.popup-preview-value {
   display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center;
-  transform: scale(1.44);
-  mask-image: linear-gradient(to right, transparent, black 13%, black 87%, transparent), linear-gradient(to bottom, transparent 15%, black 33%, black 67%, transparent 85%);
-  mask-composite: intersect;
+  margin-top: 3px;
+  background: var(--popup-field);
+  overflow-wrap: anywhere;
 }
-.saturn figcaption {
+.popup-preview-key-link { color: #c7c2ff; }
+.popup-preview-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.popup-preview-actions b { background: #b9aaff; color: #191529; border-color: #b9aaff; }
+@media (max-width: 380px) {
+  .popup-preview-header { font-size: 16px; }
+}
+.product-preview figcaption {
   padding-top: 10px;
   color: var(--muted);
   font-size: 13px;
   line-height: 1.5;
 }
-.saturn a { text-underline-offset: 3px; }
 
 .features { grid-area: 2 / 2; padding-block: 34px 0; }
 h2 { font-size: clamp(2rem, 3.6vw, 3.2rem); line-height: 1.1; font-weight: 690; letter-spacing: -.05em; }
@@ -210,25 +265,12 @@ kbd { padding: 2px 5px; border: 1px solid #435273; border-radius: 4px; }
 .install code { color: var(--paper); font: .9em var(--mono); overflow-wrap: anywhere; }
 .site-footer { min-height: 74px; color: var(--muted); }
 
-@media (min-width: 901px) {
-  .saturn-frame {
-    mask-image: linear-gradient(to right, transparent, black 13%, black 87%, transparent),
-      linear-gradient(to bottom, transparent, black 12%, black 88%, transparent);
-    mask-composite: intersect;
-  }
+@media (max-height: 620px) {
+  .product-preview { position: static; }
 }
 
 @media (min-width: 901px) and (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: scroll()) {
-    .saturn img {
-      animation: approach auto linear both;
-      animation-timeline: scroll(root block);
-      animation-range: 0px 630px;
-    }
-    @keyframes approach {
-      from { transform: scale(1.44); }
-      to { transform: scale(1.55) translateY(-1%); }
-    }
     .install > * {
       animation: settle auto linear both;
       animation-timeline: view();
@@ -244,9 +286,7 @@ kbd { padding: 2px 5px; border: 1px solid #435273; border-radius: 4px; }
 @media (max-width: 900px) {
   .wrap { width: calc(100% - 48px); }
   .showcase { display: block; padding-block: 18px 48px; }
-  .saturn { position: static; margin-top: 0; }
-  .saturn-frame { aspect-ratio: 2.4; }
-  .saturn img { transform: none; mask-image: linear-gradient(to right, transparent, black 13%, black 87%, transparent); }
+  .product-preview { position: static; margin-inline: auto; margin-top: 0; }
   .hero { min-height: 0; padding-block: 27px 32px; }
   .features { padding-top: 54px; }
 }
