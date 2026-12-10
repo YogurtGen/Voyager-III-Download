@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Unduh Voyager III untuk Opera. Jawab pilihan ganda atau esai dari screenshot dan isi formulir di tab aktif.">
+  <title>Voyager III untuk Opera</title>
+  <link rel="icon" href="./assets/voyager.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./cards.js"></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./">
+      <img src="./assets/voyager.png" width="36" height="36" alt="">
+      Voyager III
+    </a>
+    <nav aria-label="Halaman ini"><a href="#pasang">Cara pasang <span aria-hidden="true">↘</span></a></nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <figure class="saturn">
+        <img src="./assets/saturn.jpg" width="1920" height="746" alt="Saturnus dan cincinnya saat membelakangi Matahari, dipotret oleh Cassini">
+        <figcaption>Saturnus dari Cassini <a href="https://science.nasa.gov/resource/the-day-the-earth-smiled/">NASA / JPL-Caltech / SSI</a></figcaption>
+      </figure>
+      <div class="hero-copy">
+        <h1 id="title">Voyager <span>III</span></h1>
+        <p class="intro">Jawab soal dari screenshot atau isi formulir langsung di tab Opera yang sedang dibuka.</p>
+        <a class="download" href="./Voyager-III-V-Key.zip" download>
+          Unduh untuk Opera <span aria-hidden="true">↓</span>
+        </a>
+        <p class="release">v1.8.0 <span aria-hidden="true">·</span> ZIP 58 KB <span aria-hidden="true">·</span> Perlu kode V-Key</p>
+      </div>
+    </section>
+
+    <section class="features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <h2 id="features-title">Tiga cara pakai</h2>
+        <p>Screenshot mencakup bagian tab yang terlihat. Shortcut bisa diganti lewat <b>Atur shortcut</b> di popup.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-display choice" aria-hidden="true">
+            <span>A</span><span class="selected">B</span><span>C</span><span>D</span>
+          </div>
+          <h3>Pilihan ganda</h3>
+          <p>Ambil screenshot tab dan tampilkan huruf jawaban di pojok layar.</p>
+          <div class="card-action" aria-label="Shortcut Alt dan C"><kbd>Alt</kbd><span aria-hidden="true">+</span><kbd>C</kbd></div>
+        </article>
+        <article class="card">
+          <div class="card-display essay" aria-hidden="true"><span></span><span></span><span></span></div>
+          <h3>Esai</h3>
+          <p>Jawaban langsung muncul di bagian atas, lalu diikuti alasan singkat.</p>
+          <div class="card-action" aria-label="Shortcut Alt, Shift, dan E"><kbd>Alt</kbd><span aria-hidden="true">+</span><kbd>Shift</kbd><span aria-hidden="true">+</span><kbd>E</kbd></div>
+        </article>
+        <article class="card">
+          <div class="card-display form" aria-hidden="true"><span>✓</span><span></span></div>
+          <h3>Autofill formulir</h3>
+          <p>Isi kolom, checkbox, atau dropdown. Tombol Kirim tetap kamu yang tekan.</p>
+          <div class="card-action">Buka popup Voyager</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="install" id="pasang" aria-labelledby="install-title">
+      <div>
+        <h2 id="install-title">Cara pasang</h2>
+        <p>Siapkan kode V-Key dan API key Gemini atau OpenAI milikmu.</p>
+      </div>
+      <ol>
+        <li><strong>Ekstrak ZIP.</strong> Simpan folder hasil ekstrak di tempat yang gampang ditemukan.</li>
+        <li><strong>Muat folder di Opera.</strong> Buka <code>opera://extensions</code>, nyalakan <b>Developer mode</b>, klik <b>Load unpacked</b>, lalu pilih folder yang berisi <code>manifest.json</code>.</li>
+        <li><strong>Aktifkan Voyager.</strong> Buka popup ekstensi, masukkan kode V-Key, lalu pilih penyedia dan model di pengaturan. Untuk Gemini, tempel API key dari Google AI Studio. Untuk OpenAI, jalankan <code>Mulai OpenAI.cmd</code> dari folder ekstrak dan ikuti petunjuk untuk mendapat kode sambungan.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Voyager III</span>
+    <a href="https://yapp.ink/fensulix">Support on Yapp <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
