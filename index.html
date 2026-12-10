@@ -16,51 +16,54 @@
       <img src="./assets/voyager.png" width="36" height="36" alt="">
       Voyager III
     </a>
-    <nav aria-label="Halaman ini"><a href="#pasang">Cara pasang</a></nav>
+    <nav aria-label="Halaman ini"><a href="#pasang"><span class="guide-mark" aria-hidden="true"></span>Cara pasang</a></nav>
   </header>
 
   <main class="wrap">
-    <section class="hero" aria-labelledby="title">
+    <div class="showcase">
+      <section class="hero" aria-labelledby="title">
+        <h1 id="title">Voyager III</h1>
+        <p class="intro">Ekstensi Opera untuk menjawab soal dari screenshot dan mengisi formulir di tab aktif.</p>
+        <a class="download" href="./Voyager-III-V-Key.zip" download>Unduh untuk Opera <span class="file-mark">ZIP</span></a>
+        <p class="release">v1.8.0 <span aria-hidden="true">·</span> 58 KB <span aria-hidden="true">·</span> Perlu kode V-Key</p>
+      </section>
       <figure class="saturn">
-        <img src="./assets/saturn.jpg" width="1920" height="746" alt="Saturnus dan cincinnya saat membelakangi Matahari, dipotret oleh Cassini">
-        <figcaption>Saturnus dari Cassini <a href="https://science.nasa.gov/resource/the-day-the-earth-smiled/">NASA / JPL-Caltech / SSI</a></figcaption>
+        <div class="saturn-frame">
+          <img src="./assets/saturn.jpg" width="1920" height="746" alt="Saturnus dan cincinnya saat membelakangi Matahari, dipotret oleh Cassini">
+        </div>
+        <figcaption><a href="https://science.nasa.gov/resource/the-day-the-earth-smiled/">Foto Saturnus oleh Cassini · NASA / JPL-Caltech / SSI</a></figcaption>
       </figure>
-      <div class="hero-copy">
-        <h1 id="title">Voyager <span>III</span></h1>
-        <p class="intro">Jawab soal dari screenshot atau isi formulir langsung di tab Opera yang sedang dibuka.</p>
-        <a class="download" href="./Voyager-III-V-Key.zip" download>Unduh untuk Opera</a>
-        <p class="release">v1.8.0 <span aria-hidden="true">·</span> ZIP 58 KB <span aria-hidden="true">·</span> Perlu kode V-Key</p>
-      </div>
-    </section>
-
-    <section class="features" aria-labelledby="features-title">
-      <div class="section-heading">
+      <section class="features" aria-labelledby="features-title">
         <h2 id="features-title">Tiga cara pakai</h2>
-        <p>Screenshot mencakup bagian tab yang terlihat. Shortcut bisa diganti lewat <b>Atur shortcut</b> di popup.</p>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="card-display choice" aria-hidden="true">
-            <span>A</span><span class="selected">B</span><span>C</span><span>D</span>
-          </div>
-          <h3>Pilihan ganda</h3>
-          <p>Ambil screenshot tab dan tampilkan huruf jawaban di pojok layar.</p>
-          <div class="card-action" aria-label="Shortcut Alt dan C"><kbd>Alt</kbd><span aria-hidden="true">+</span><kbd>C</kbd></div>
-        </article>
-        <article class="card">
-          <div class="card-display essay" aria-hidden="true"><span></span><span></span><span></span></div>
-          <h3>Esai</h3>
-          <p>Jawaban langsung muncul di bagian atas, lalu diikuti alasan singkat.</p>
-          <div class="card-action" aria-label="Shortcut Alt, Shift, dan E"><kbd>Alt</kbd><span aria-hidden="true">+</span><kbd>Shift</kbd><span aria-hidden="true">+</span><kbd>E</kbd></div>
-        </article>
-        <article class="card">
-          <div class="card-display form" aria-hidden="true"><span>✓</span><span></span></div>
-          <h3>Autofill formulir</h3>
-          <p>Isi kolom, checkbox, atau dropdown. Tombol Kirim tetap kamu yang tekan.</p>
-          <div class="card-action">Buka popup Voyager</div>
-        </article>
-      </div>
-    </section>
+        <p class="shortcut-note"><a href="#shortcut">Atur shortcut dulu</a> di popup Voyager supaya kombinasi tombolnya cocok dengan pengaturan Opera kamu.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-copy">
+              <h3>Pilihan ganda</h3>
+              <p>Ambil screenshot area tab yang terlihat dan tampilkan huruf jawaban di pojok layar.</p>
+              <div class="card-action"><span>Bawaan</span> <kbd>Alt</kbd>+<kbd>C</kbd></div>
+            </div>
+            <div class="card-display choice" aria-hidden="true"><span>A</span><span class="selected">B</span><span>C</span><span>D</span></div>
+          </article>
+          <article class="card">
+            <div class="card-copy">
+              <h3>Esai</h3>
+              <p>Jawaban langsung muncul di bagian atas, lalu diikuti alasan singkat.</p>
+              <div class="card-action"><span>Bawaan</span> <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd></div>
+            </div>
+            <div class="card-display essay" aria-hidden="true"><b>Saturnus</b><span>Planet ini punya cincin yang lebar.</span></div>
+          </article>
+          <article class="card">
+            <div class="card-copy">
+              <h3>Autofill formulir</h3>
+              <p>Isi kolom, checkbox, atau dropdown. Tombol Kirim tetap kamu yang tekan.</p>
+              <div class="card-action">Buka popup Voyager</div>
+            </div>
+            <div class="card-display form" aria-hidden="true"><span>Terisi</span>Opsi terpilih</div>
+          </article>
+        </div>
+      </section>
+    </div>
 
     <section class="install" id="pasang" aria-labelledby="install-title">
       <div>
@@ -71,13 +74,14 @@
         <li><strong>Ekstrak ZIP.</strong> Simpan folder hasil ekstrak di tempat yang gampang ditemukan.</li>
         <li><strong>Muat folder di Opera.</strong> Buka <code>opera://extensions</code>, nyalakan <b>Developer mode</b>, klik <b>Load unpacked</b>, lalu pilih folder yang berisi <code>manifest.json</code>.</li>
         <li><strong>Aktifkan Voyager.</strong> Buka popup ekstensi, masukkan kode V-Key, lalu pilih penyedia dan model di pengaturan. Untuk Gemini, tempel API key dari Google AI Studio. Untuk OpenAI, jalankan <code>Mulai OpenAI.cmd</code> dari folder ekstrak dan ikuti petunjuk untuk mendapat kode sambungan.</li>
+        <li id="shortcut"><strong>Atur shortcut sebelum pakai.</strong> Buka <b>Atur shortcut</b> di popup. Klik kolom <b>Pilihan ganda</b>, <b>Esai</b>, atau <b>Tutup panel jawaban</b>, tekan tombol yang mau kamu pakai, lalu klik <b>Simpan shortcut</b>. Kalau Opera sudah memakai kombinasi itu, pilih kombinasi lain.</li>
       </ol>
     </section>
   </main>
 
   <footer class="site-footer wrap">
     <span>Voyager III</span>
-    <a href="https://yapp.ink/fensulix">Support on Yapp</a>
+    <a href="https://yapp.ink/fensulix"><span class="heart-mark" aria-hidden="true"></span>Support on Yapp</a>
   </footer>
 </body>
 </html>
