@@ -210,6 +210,14 @@ kbd { padding: 2px 5px; border: 1px solid #435273; border-radius: 4px; }
 .install code { color: var(--paper); font: .9em var(--mono); overflow-wrap: anywhere; }
 .site-footer { min-height: 74px; color: var(--muted); }
 
+@media (min-width: 901px) {
+  .saturn-frame {
+    mask-image: linear-gradient(to right, transparent, black 13%, black 87%, transparent),
+      linear-gradient(to bottom, transparent, black 12%, black 88%, transparent);
+    mask-composite: intersect;
+  }
+}
+
 @media (min-width: 901px) and (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: scroll()) {
     .saturn img {
