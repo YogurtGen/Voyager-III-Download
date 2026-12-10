@@ -126,7 +126,7 @@ h1 {
   height: 100%;
   object-fit: contain;
   object-position: center;
-  transform: scale(1.33);
+  transform: scale(1.44);
   mask-image: linear-gradient(to right, transparent, black 13%, black 87%, transparent), linear-gradient(to bottom, transparent 15%, black 33%, black 67%, transparent 85%);
   mask-composite: intersect;
 }
@@ -218,8 +218,8 @@ kbd { padding: 2px 5px; border: 1px solid #435273; border-radius: 4px; }
       animation-range: 0px 630px;
     }
     @keyframes approach {
-      from { transform: scale(1.33); }
-      to { transform: scale(1.45) translateY(-1%); }
+      from { transform: scale(1.44); }
+      to { transform: scale(1.55) translateY(-1%); }
     }
     .install > * {
       animation: settle auto linear both;
